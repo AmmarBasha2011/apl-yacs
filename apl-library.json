@@ -1,0 +1,20 @@
+{
+  "name": "yacs",
+  "package": "yacs",
+  "version": "1.0.0",
+  "title": "مكتبة yacs — مكتبة yacs للغة APL للغة APL",
+  "description": "مكتبة yacs للغة APL. كلمات عربية للغة APL تلف حزمة yacs.",
+  "entry": "yacs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yacs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yacs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yacs"
+}
