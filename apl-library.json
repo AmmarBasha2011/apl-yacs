@@ -3,7 +3,7 @@
  "package": "yacs",
  "version": "1.0.0",
  "title": "مكتبة yacs للغة APL",
- "description": "مكتبة yacs للغة APL. كلمات عربية للغة APL تلف حزمة yacs.",
+ "description": "نظام إعدادات هرمي بسيط بأسماء عربية: العُقد والدمج.",
  "entry": "yacs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
